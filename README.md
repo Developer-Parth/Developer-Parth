@@ -10,7 +10,7 @@
 </p>
 
 # 💫 About Me:
-I'm a 17 year old high school developer who builds web apps, games, and AI experiments with a strong focus on execution and real-world application.<br><br>I prefer learning by building — whether it's creating 3D web interfaces, cloning platforms to understand architecture, or participating in 24-hour hackathons.<br><br>Alongside coding, I’m strengthening my mathematical and analytical foundation while preparing for competitive exams.<br><br>I’m particularly interested in AI systems, large-scale problem solving, and long-term technology research.
+I'm a 17 year old high school developer who builds web apps, games, and AI experiments with a strong focus on execution and real-world application.<br><br>I prefer learning by building — whether it's creating 3D web interfaces, cloning platforms to understand architecture, or participating hackathons.<br><br>Alongside coding, I’m strengthening my mathematical and analytical foundation while preparing for competitive exams.<br><br>I’m particularly interested in AI systems, large-scale problem solving, and long-term technology research.
 
 
 ## 🌐 Socials:
