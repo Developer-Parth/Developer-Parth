@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Parth Thukral</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">A passionate funstack developer from India</h3>
 
 <p align="center">
   <img src="parth.gif" alt="My logo" style="border-radius: 50%; width: 150px; height: 150px; display: block; margin: auto; object-fit: cover;"/>
